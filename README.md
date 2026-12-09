@@ -7,8 +7,8 @@ Aplikasi **Pendaftaran Kegiatan Kampus (Campus Events)** — Ujian Praktikum Pem
 | Nama Lengkap | Genius Wicaksono |
 | NIM | 20240801198 |
 | Kategori NIM | **Genap** (digit terakhir 8) |
-| Kelas | _(isi kelas)_ |
-| Paket Soal | _(isi paket — lihat catatan di bawah)_ |
+| Kelas | _(KH 001)_ |
+| Paket Soal | _(PAKET 4)_ |
 
 ## Ketentuan NIM Genap yang diterapkan
 - AppBar `[Judul] - [NIM]`, mis. `Kegiatan Kampus - 20240801198`

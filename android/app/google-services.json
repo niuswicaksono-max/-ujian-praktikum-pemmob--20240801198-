@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "798364560701",
+    "project_id": "uprak-pm-20240801198",
+    "storage_bucket": "uprak-pm-20240801198.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:798364560701:android:5d64a5d2ae0ee29d31a954",
+        "android_client_info": {
+          "package_name": "com.example.uprak_pm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRsFuUnxEnuYT7HWtTnnsBvoFGvHzL0ZU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -44,4 +44,5 @@ APK: `build/app/outputs/flutter-apk/app-release.apk` → unggah ke GitHub Releas
 5. Build APK release: _tempel link GitHub Releases di sini_
 
 ## Screenshot
-_Tempel screenshot 5 halaman (Light/Dark, ID/EN) dan output `flutter test` di sini._
+<img width="199" height="61" alt="image" src="https://github.com/user-attachments/assets/a1e4a92d-77ed-44f2-8856-a420c0ccfa8d" />
+
